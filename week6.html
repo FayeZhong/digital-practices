@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>
-      Week 6 | Yifei’s Digital Lab
+      Week 6: Identity and Classification | Yifei’s Digital Lab
     </title>
     <link rel="stylesheet" href="mystylesheet.css">
   </head>
@@ -24,16 +24,66 @@
         Week 06
       </p>
       <h1>
-        Week 6 reflection
+        Identity, algorithmic identity and representation
       </h1>
-      <p class="note">
-        Reflection to follow. I will add the workshop topic and my reflection here.
-      </p>
+      <p class="note">How much can a category tell us about a person? This week, I explored algorithmic identity through my Xiaohongshu content preferences and a classification exercise involving 32 accounts.</p>
+
+      <h2>What is algorithmic identity?</h2>
+      <p>Algorithmic identity refers to the profiles or identity labels that systems generate by collecting and interpreting our behavioural data. It does not necessarily match how we identify ourselves, and it changes as data and classification criteria change. These classifications influence the content we see and how platforms or other institutions treat us.</p>
+      <p>Cheney-Lippold (2017) calls the data-based models used in this process “measurable types”. This helped me understand that a platform’s category is an interpretation made for particular purposes, rather than a complete description of a person. Even a label that feels accurate can leave out the reasons behind someone’s behaviour.</p>
+
+      <h2>How does Sumpter classify his friends?</h2>
+      <p>Sumpter (2018) examines the 15 most recent Facebook posts of 32 friends, assigning posts to 13 topics and recording the counts in a matrix. He uses principal component analysis (PCA) to reduce these dimensions to two main patterns, which he describes as “public vs personal” and “culture vs workplace”. He then uses k-means clustering to identify three groups whose posts broadly concern personal life, work and work-related lifestyle, or wider social and cultural events.</p>
+      <p>When applying this framework to Xiaohongshu, I would add or refine some categories. Education and study abroad could be distinguished from general lifestyle content, while fandom could capture activities beyond music or film. I would also separate personal buying and selling from commercial advertising: seeking a concert ticket has a different purpose from promoting a brand.</p>
+
+      <h2>My classification exercise</h2>
+      <p>My dataset contains 15 posts from each of 32 Xiaohongshu accounts, giving 480 posts. I used the first 15 posts in homepage order, including pinned posts, and included accounts beyond personal friends, as permitted for the exercise. The matrix records one main category per post. Unlike a platform that may build profiles from searches, viewing activity, saves and likes, my analysis was limited to the sampled posts.</p>
+      <figure class="workshop-evidence">
+        <a href="images/week6/classification-matrix.png"><img src="images/week6/classification-matrix.png" width="2534" height="992" alt="Classification matrix for 32 accounts, recording counts of posts across 13 categories, including family, music, products and lifestyle." loading="lazy"></a>
+        <figcaption>Figure 1. Classification of 15 posts from each of 32 accounts. This screenshot uses randomly assigned account codes; the workbook now uses numbers 1–32.</figcaption>
+      </figure>
+      <h2>What the scatter plot shows</h2>
+      <p>I used Excel to compare Product/Advertising and Lifestyle post counts. This is a comparison of two selected categories, rather than a PCA of the whole matrix. Three accounts have all 15 sampled posts classified as Product/Advertising, while two have all 15 classified as Lifestyle. Other accounts have a mixture of these and other topics. These patterns describe this sample, not Xiaohongshu users generally.</p>
+      <figure class="workshop-evidence">
+        <a href="images/week6/advertising-lifestyle-scatter.png"><img src="images/week6/advertising-lifestyle-scatter.png" width="1588" height="1058" alt="Scatter plot of Product/Advertising post counts on the horizontal axis and Lifestyle post counts on the vertical axis for 32 accounts." loading="lazy"></a>
+        <figcaption>Figure 2. Product/Advertising and Lifestyle post counts, each out of 15 sampled posts per account. Accounts with identical counts overlap at the same point.</figcaption>
+      </figure>
+      <p>Some points overlap, so fewer than 32 separate dots are visible. A point at (0, 0) means that an account’s sampled posts belong to other categories, not that it posted nothing. Because each account contributes 15 posts and each post has one main category, a higher count in one category also leaves fewer posts available for the others.</p>
+
+      <h2>What was difficult to classify?</h2>
+      <p>A post about studying abroad could concern education or everyday life. A K-pop fan’s post might involve music, but also friendships, fan activities or personal experiences. Assigning one main category made posts easier to count and compare, but concealed these overlapping meanings. Product/Advertising is also a broad coding category; inclusion does not establish that a post was a paid advertisement.</p>
+      <p>The chart leaves out both the other categories and the detail within individual posts. It cannot establish whether someone has a lasting interest, is temporarily curious, or is seeking information for a particular situation. Nor can it tell me whether that interest will continue. I therefore see these classifications as a snapshot of posting activity, rather than a complete or permanent representation of each person.</p>
+
+      <h2>My content preferences on Xiaohongshu</h2>
+      <p>Xiaohongshu is the social media platform I use most frequently, so it has many opportunities to collect data about my interests. Its content preference categories seem broadly accurate to me. I follow K-pop and enjoy watching dance videos, especially K-pop performances. I also like food content, although this changes with my circumstances: in China, I mostly look for places to eat, while abroad, I watch more cooking tutorials. As I am currently trying to lose weight, I also view weight-loss content.</p>
+      <figure class="workshop-evidence preference-evidence">
+        <a href="images/week6/content-preferences.jpg"><img src="images/week6/content-preferences.jpg" width="1320" height="2540" alt="Xiaohongshu content preferences screen showing a distribution for the last seven days and controls for categories including food tutorials, dancing and study abroad." loading="lazy"></a>
+        <figcaption>Figure 3. The platform’s presentation of my recent content preferences, alongside category controls. Study Abroad is shown as Reduced.</figcaption>
+      </figure>
+      <p>However, I do not understand what “Daily Life” includes, as it seems very broad. “Other” is even less clear: it takes up a large part of my chart, which I initially described as almost half. My group members also noticed large “Other” segments. Although I recognise many of the interests shown, I cannot fully interpret the categories through which the platform represents me. This connects to Cheney-Lippold’s (2017) discussion of classification systems whose meanings are not necessarily transparent to the people being classified.</p>
+      <figure class="workshop-evidence preference-evidence">
+        <a href="images/week6/preference-controls.jpg"><img src="images/week6/preference-controls.jpg" width="1320" height="995" alt="Preference controls showing Daily Life as Increased and Celebrity Info as Reduced, followed by an option to filter recommendation keywords." loading="lazy"></a>
+        <figcaption>Figure 4. Further preference controls: Daily Life is shown as Increased and Celebrity Info as Reduced. The screen also offers keyword filtering.</figcaption>
+      </figure>
+      <p>These controls offer a way to influence recommendations, but they do not explain how the categories are defined or weighted. The platform can register activity, while my reasons for that activity remain harder to interpret. My change from restaurant recommendations to cooking tutorials, for example, relates to where I am living. A topic label alone does not explain that context.</p>
+
+      <h2>Ethics and what I learned</h2>
+      <p>I replaced real usernames and account IDs with study codes; the workbook now uses numbers 1–32. Here I share category counts rather than original posts or profile links. For my own account, the sample included posts visible only to me, which makes the distinction between collecting information and publishing it especially relevant. Removing identifiers reduces exposure, but does not make the classifications neutral or complete.</p>
+      <p>Collecting data to compare posting topics led me to count categories, rather than document every post’s meaning. A different purpose, such as understanding fan communities or changes in interests, would require different categories and more context. The exercise showed me that classification makes patterns visible while also deciding which differences disappear. If I repeated it, I would write clearer category definitions and retain notes on ambiguous cases alongside the counts.</p>
+
+      <div class="sources">
+        <strong>References and materials</strong>
+        <p>Cheney-Lippold, J. (2017). ‘Introduction’. In <em>We Are Data: Algorithms and the Making of Our Digital Selves</em>. New York: NYU Press, pp. 1–32. Available via <a href="https://leeds.primo.exlibrisgroup.com/permalink/44LEE_INST/13rlbcs/alma991020300930505181">Leeds University Library</a>.</p>
+        <p>Sumpter, D. (2018). ‘The Principal Components of Friendship’, Chapter 3. In <em>Outnumbered: From Facebook and Google to Fake News and Filter-Bubbles — The Algorithms That Control Our Lives</em>. London: Bloomsbury. Available via <a href="https://leeds.primo.exlibrisgroup.com/permalink/44LEE_INST/13rlbcs/alma991019679441905181">Leeds University Library</a>.</p>
+        <p>COMM5780M teaching team. Workshop instructions and Sumpter’s Matrix template. Figures show my classified dataset, Excel visualisation and Xiaohongshu content preference screenshots. Click any image to view it at full size.</p>
+        <p><strong>Assistance:</strong> ChatGPT/Codex assisted with collecting and categorising the sampled posts, organising the spreadsheet, Excel guidance, discussing the readings, and translating and editing my reflections. It also helped implement this webpage. The personal experiences and classification difficulties discussed here are drawn from my account of the activity.</p>
+      </div>
       <p>
         <a href="index.html#journal">
           ← Back to all reflections
         </a>
       </p>
     </main>
+    <footer><div class="wrap">Yifei’s Digital Lab · Learning in progress</div></footer>
   </body>
 </html>
